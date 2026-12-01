@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TikTok Comment Manager</string>
+    <string name="accessibility_service_label">TikTok Auto-Visit Helper</string>
+    <string name="accessibility_service_description">Helps tap video commenters, wait on profiles, and return automatically when you tap Start on the floating button inside TikTok.</string>
+</resources>
